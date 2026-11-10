@@ -1,0 +1,27 @@
+# Backend (Laravel 12)
+/backend/vendor/
+/backend/.env
+/backend/.env.backup
+/backend/.env.production
+/backend/.phpunit.result.cache
+/backend/database/*.sqlite
+/backend/storage/logs/*.log
+/backend/storage/framework/cache/data/*
+!/backend/storage/framework/cache/data/.gitignore
+/backend/storage/framework/sessions/*
+!/backend/storage/framework/sessions/.gitignore
+/backend/storage/framework/views/*
+!/backend/storage/framework/views/.gitignore
+/backend/bootstrap/cache/*.php
+
+# Frontend (React - Create React App)
+/frontend/node_modules/
+/frontend/build/
+/frontend/.env
+/frontend/.env.*
+
+# System & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
