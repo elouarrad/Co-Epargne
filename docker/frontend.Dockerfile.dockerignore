@@ -1,0 +1,17 @@
+# Dependances et artefacts locaux
+frontend/node_modules/
+frontend/build/
+frontend/.env
+frontend/.env.*
+
+# Backend non utilise par l'image frontend
+backend/
+
+# Documentation et fichiers hors conteneurs
+*.docx
+*.md
+start.bat
+.git/
+.vscode/
+.DS_Store
+Thumbs.db
