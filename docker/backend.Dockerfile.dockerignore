@@ -1,0 +1,21 @@
+# Dependances et artefacts locaux
+backend/vendor/
+backend/.env
+backend/.phpunit.result.cache
+backend/storage/logs/*.log
+backend/storage/framework/cache/data/*
+backend/storage/framework/sessions/*
+backend/storage/framework/views/*
+backend/bootstrap/cache/*.php
+
+# Frontend non utilise par l'image backend
+frontend/
+
+# Documentation et fichiers hors conteneurs
+*.docx
+*.md
+start.bat
+.git/
+.vscode/
+.DS_Store
+Thumbs.db
