@@ -96,8 +96,8 @@ export default function LoginPage() {
             <ArrowLeft size={15} />
             Retour à l&apos;accueil
           </Link>
-          <Link to="/register" style={{ color: '#2c7a36', fontWeight: 600 }}>
-            Créer un compte membre
+          <Link to="/#adhesion" style={{ color: '#2c7a36', fontWeight: 600 }}>
+            Adhérer
           </Link>
         </div>
       </div>

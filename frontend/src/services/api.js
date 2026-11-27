@@ -24,7 +24,6 @@ api.interceptors.response.use(
       localStorage.removeItem('coop_user');
       if (
         !window.location.pathname.startsWith('/login') &&
-        !window.location.pathname.startsWith('/register') &&
         window.location.pathname !== '/'
       ) {
         window.location.href = '/login';

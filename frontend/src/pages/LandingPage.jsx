@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import {
   Wallet,
   HandCoins,
@@ -17,6 +17,7 @@ import { useAuth } from '../context/AuthContext';
 
 export default function LandingPage() {
   const { user } = useAuth();
+  const location = useLocation();
   const [coop, setCoop] = useState(null);
   const [stats, setStats] = useState(null);
   const [loading, setLoading] = useState(true);
@@ -44,6 +45,15 @@ export default function LandingPage() {
       .catch(() => { })
       .finally(() => setLoading(false));
   }, []);
+
+  useEffect(() => {
+    if (location.hash) {
+      const target = document.getElementById(location.hash.slice(1));
+      if (target) {
+        target.scrollIntoView({ behavior: 'smooth' });
+      }
+    }
+  }, [location.hash]);
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -316,19 +326,11 @@ export default function LandingPage() {
               <div
                 style={{
                   display: 'flex',
-                  justifyContent: 'space-between',
+                  justifyContent: 'flex-end',
                   alignItems: 'center',
-                  flexWrap: 'wrap',
-                  gap: 12,
                   marginTop: 12,
                 }}
               >
-                <span style={{ fontSize: '0.84rem', color: '#64748b' }}>
-                  Vous souhaitez créer directement un compte ?{' '}
-                  <Link to="/register" style={{ color: '#2c7a36', fontWeight: 700 }}>
-                    Inscription rapide
-                  </Link>
-                </span>
                 <button
                   type="submit"
                   className="btn btn-gradient"

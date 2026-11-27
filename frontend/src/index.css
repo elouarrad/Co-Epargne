@@ -719,10 +719,6 @@ textarea.form-control {
   animation: slideUp 0.35s ease-out;
 }
 
-.auth-card.auth-card-wide {
-  max-width: 580px;
-}
-
 .auth-logo {
   text-align: center;
   margin-bottom: 24px;

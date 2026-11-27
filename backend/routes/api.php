@@ -16,7 +16,6 @@ Route::get('/cooperative', [CooperativeController::class, 'show']);
 Route::post('/demandes-adhesion', [DemandeAdhesionController::class, 'store']);
 
 Route::prefix('auth')->group(function () {
-    Route::post('/register', [AuthController::class, 'register']);
     Route::post('/login', [AuthController::class, 'login']);
 });
 

@@ -48,14 +48,6 @@ export function AuthProvider({ children }) {
     return data.user;
   };
 
-  const register = async (payload) => {
-    const { data } = await api.post('/auth/register', payload);
-    localStorage.setItem('coop_token', data.token);
-    localStorage.setItem('coop_user', JSON.stringify(data.user));
-    setUser(data.user);
-    return data.user;
-  };
-
   const logout = async () => {
     try {
       await api.post('/auth/logout');
@@ -69,7 +61,7 @@ export function AuthProvider({ children }) {
   };
 
   return (
-    <AuthContext.Provider value={{ user, loading, login, register, logout }}>
+    <AuthContext.Provider value={{ user, loading, login, logout }}>
       {children}
     </AuthContext.Provider>
   );
