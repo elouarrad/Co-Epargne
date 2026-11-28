@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { ScrollText, Search, Pencil, Trash2, Printer } from 'lucide-react';
+import { ScrollText, Search, Pencil, Trash2 } from 'lucide-react';
 import api, { getErrorMessage } from '../services/api';
 import { useAuth } from '../context/AuthContext';
 import { useToast } from '../components/Toast';
@@ -94,10 +94,6 @@ export default function OperationsPage() {
             Historique complet des dépôts et retraits avec filtrage multicritères.
           </p>
         </div>
-        <button type="button" className="btn btn-outline" onClick={() => window.print()}>
-          <Printer size={17} />
-          Imprimer le relevé
-        </button>
       </div>
 
       {/* Summary Cards */}
@@ -106,13 +102,13 @@ export default function OperationsPage() {
           <div className="stat-number" style={{ color: '#2c7a36' }}>
             + {formatMoney(summary.total_depots)}
           </div>
-          <div className="stat-label">Total Dépôts (filtré)</div>
+          <div className="stat-label">Total Dépôts </div>
         </div>
         <div className="stat-card">
           <div className="stat-number" style={{ color: '#dc2626' }}>
             - {formatMoney(summary.total_retraits)}
           </div>
-          <div className="stat-label">Total Retraits (filtré)</div>
+          <div className="stat-label">Total Retraits </div>
         </div>
         <div className="stat-card">
           <div className="stat-number">{operations.length}</div>
