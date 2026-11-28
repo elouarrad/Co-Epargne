@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import {
   LayoutDashboard,
   Users,
@@ -12,8 +12,6 @@ import {
   Bell,
   CheckCircle2,
   AlertTriangle,
-  ArrowDownCircle,
-  ArrowUpCircle,
   ScrollText,
 } from 'lucide-react';
 import {
@@ -32,7 +30,6 @@ import { formatMoney, formatDateTime, getStatusMeta } from '../utils/formatters'
 
 export default function DashboardPage() {
   const { user } = useAuth();
-  const navigate = useNavigate();
   const [data, setData] = useState(null);
   const [loading, setLoading] = useState(true);
 
@@ -40,7 +37,7 @@ export default function DashboardPage() {
     api
       .get('/dashboard')
       .then((res) => setData(res.data))
-      .catch(() => {})
+      .catch(() => { })
       .finally(() => setLoading(false));
   }, []);
 
@@ -224,48 +221,6 @@ export default function DashboardPage() {
         </div>
       </div>
 
-      {/* Quick Actions for Tresorier */}
-      {!isAdmin && (
-        <div className="quick-actions-grid">
-          <div className="quick-action-card" onClick={() => navigate('/guichet?mode=depot')}>
-            <div className="stat-icon-wrap stat-icon-green" style={{ marginBottom: 10 }}>
-              <ArrowDownCircle size={28} />
-            </div>
-            <div style={{ fontWeight: 700, marginBottom: 4 }}>Effectuer un Dépôt</div>
-            <div style={{ fontSize: '0.83rem', color: '#64748b' }}>
-              Créditer le compte d&apos;épargne d&apos;un membre
-            </div>
-          </div>
-          <div className="quick-action-card" onClick={() => navigate('/guichet?mode=retrait')}>
-            <div className="stat-icon-wrap stat-icon-red" style={{ marginBottom: 10 }}>
-              <ArrowUpCircle size={28} />
-            </div>
-            <div style={{ fontWeight: 700, marginBottom: 4 }}>Effectuer un Retrait</div>
-            <div style={{ fontSize: '0.83rem', color: '#64748b' }}>
-              Débiter avec vérification immédiate du solde
-            </div>
-          </div>
-          <div className="quick-action-card" onClick={() => navigate('/operations')}>
-            <div className="stat-icon-wrap stat-icon-blue" style={{ marginBottom: 10 }}>
-              <ScrollText size={28} />
-            </div>
-            <div style={{ fontWeight: 700, marginBottom: 4 }}>Journal Global</div>
-            <div style={{ fontSize: '0.83rem', color: '#64748b' }}>
-              Consulter et filtrer toutes les opérations
-            </div>
-          </div>
-          <div className="quick-action-card" onClick={() => navigate('/prets')}>
-            <div className="stat-icon-wrap stat-icon-amber" style={{ marginBottom: 10 }}>
-              <HandCoins size={28} />
-            </div>
-            <div style={{ fontWeight: 700, marginBottom: 4 }}>Prêts Internes</div>
-            <div style={{ fontSize: '0.83rem', color: '#64748b' }}>
-              Approuver et encaisser les remboursements
-            </div>
-          </div>
-        </div>
-      )}
-
       {/* KPI Cards */}
       <div className="stats-grid">
         <div className="stat-card">
@@ -273,7 +228,7 @@ export default function DashboardPage() {
             <Wallet size={26} />
           </div>
           <div className="stat-number">{formatMoney(stats.total_epargne)}</div>
-          <div className="stat-label">Total Épargne (Liquidités)</div>
+          <div className="stat-label">Total Épargne </div>
         </div>
         <div className="stat-card">
           <div className="stat-icon-wrap stat-icon-blue">

@@ -1093,30 +1093,6 @@ textarea.form-control {
   gap: 22px;
 }
 
-.quick-actions-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-  gap: 16px;
-  margin-bottom: 24px;
-}
-
-.quick-action-card {
-  background: #fff;
-  border-radius: 16px;
-  padding: 22px 18px;
-  text-align: center;
-  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
-  border: 1.5px solid #e8edf2;
-  cursor: pointer;
-  transition: all 0.22s;
-}
-
-.quick-action-card:hover {
-  transform: translateY(-3px);
-  border-color: #2c7a36;
-  box-shadow: 0 10px 26px rgba(15, 23, 42, 0.08);
-}
-
 .progress-bar-track {
   height: 8px;
   background: #e5e7eb;
