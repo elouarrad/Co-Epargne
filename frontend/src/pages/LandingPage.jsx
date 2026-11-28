@@ -259,7 +259,7 @@ export default function LandingPage() {
                     required
                     value={form.nom_demandeur}
                     onChange={(e) => setForm({ ...form, nom_demandeur: e.target.value })}
-                    placeholder="Ex: El Amrani"
+
                   />
                 </div>
                 <div className="form-group">
@@ -269,7 +269,7 @@ export default function LandingPage() {
                     required
                     value={form.prenom_demandeur}
                     onChange={(e) => setForm({ ...form, prenom_demandeur: e.target.value })}
-                    placeholder="Ex: Youssef"
+
                   />
                 </div>
                 <div className="form-group">
@@ -279,7 +279,7 @@ export default function LandingPage() {
                     required
                     value={form.cin}
                     onChange={(e) => setForm({ ...form, cin: e.target.value })}
-                    placeholder="Ex: JC123456"
+
                   />
                 </div>
                 <div className="form-group">
@@ -289,7 +289,7 @@ export default function LandingPage() {
                     required
                     value={form.telephone}
                     onChange={(e) => setForm({ ...form, telephone: e.target.value })}
-                    placeholder="Ex: +212 6 12 34 56 78"
+
                   />
                 </div>
                 <div className="form-group">
@@ -300,7 +300,7 @@ export default function LandingPage() {
                     required
                     value={form.email}
                     onChange={(e) => setForm({ ...form, email: e.target.value })}
-                    placeholder="Ex: youssef@exemple.ma"
+
                   />
                 </div>
                 <div className="form-group">
@@ -309,7 +309,7 @@ export default function LandingPage() {
                     className="form-control"
                     value={form.adresse}
                     onChange={(e) => setForm({ ...form, adresse: e.target.value })}
-                    placeholder="Quartier, Ville"
+
                   />
                 </div>
                 <div className="form-group form-grid-full">
@@ -356,7 +356,7 @@ export default function LandingPage() {
           background: '#fff',
         }}
       >
-        © {new Date().getFullYear()} {coop?.nom || 'Co-Épargne'} - Gestion de Coopérative
+        © {new Date().getFullYear()} {'Co-Épargne'} - Coopérative d'épargne
       </footer>
     </div>
   );

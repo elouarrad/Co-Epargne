@@ -259,7 +259,7 @@ export default function GuichetPage() {
                         style={{ fontSize: '1.2rem', fontWeight: 700 }}
                         value={montant}
                         onChange={(e) => setMontant(e.target.value)}
-                        placeholder="Ex: 1500.00"
+
                       />
                     </div>
 
@@ -301,8 +301,8 @@ export default function GuichetPage() {
                       {submitting
                         ? 'Validation en cours...'
                         : mode === 'depot'
-                        ? 'Valider le Dépôt'
-                        : 'Valider le Retrait'}
+                          ? 'Valider le Dépôt'
+                          : 'Valider le Retrait'}
                     </button>
                   </form>
                 </>
