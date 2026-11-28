@@ -564,28 +564,28 @@ textarea.form-control {
 }
 
 .badge-success {
-  background: #dcfce7;
-  color: #166534;
+  background: #166534;
+  color: #ffffff;
 }
 
 .badge-danger {
-  background: #fee2e2;
-  color: #b91c1c;
+  background: #b91c1c;
+  color: #ffffff;
 }
 
 .badge-warning {
-  background: #fef3c7;
-  color: #92400e;
+  background: #92400e;
+  color: #ffffff;
 }
 
 .badge-info {
-  background: #e0f2fe;
-  color: #0369a1;
+  background: #0369a1;
+  color: #ffffff;
 }
 
 .badge-secondary {
-  background: #f1f5f9;
-  color: #475569;
+  background: #475569;
+  color: #ffffff;
 }
 
 .alert {
@@ -599,23 +599,23 @@ textarea.form-control {
 }
 
 .alert-success {
-  background: #eef8ef;
-  color: #166534;
+  background: #166534;
+  color: #ffffff;
 }
 
 .alert-danger {
-  background: #fef2f2;
-  color: #991b1b;
+  background: #991b1b;
+  color: #ffffff;
 }
 
 .alert-warning {
-  background: #fffbeb;
-  color: #92400e;
+  background: #92400e;
+  color: #ffffff;
 }
 
 .alert-info {
-  background: #f0f9ff;
-  color: #075985;
+  background: #075985;
+  color: #ffffff;
 }
 
 /* ==================== MODAL ==================== */
