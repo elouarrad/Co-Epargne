@@ -10,7 +10,6 @@ import {
   TrendingUp,
   TrendingDown,
   Bell,
-  CheckCircle2,
   AlertTriangle,
   ScrollText,
 } from 'lucide-react';
@@ -351,11 +350,6 @@ export default function DashboardPage() {
               <div>
                 Encours des prêts actifs : <strong>{formatMoney(stats.encours_prets)}</strong>
               </div>
-            </div>
-
-            <div className="alert alert-success">
-              <CheckCircle2 size={18} style={{ flexShrink: 0, marginTop: 2 }} />
-              <div>Système opérationnel : API Laravel &amp; MySQL synchronisés.</div>
             </div>
           </div>
         </div>
