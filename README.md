@@ -39,27 +39,32 @@ Co-Epargne/
 ## Aperçu de l'application
 
 ### Page d'accueil publique
-<img width="2732" height="1700" alt="accueil" src="https://github.com/user-attachments/assets/e766dac0-1e1f-4c94-ab4a-f25d71618171" />
+<img width="2732" height="1700" alt="accueil" src="https://github.com/user-attachments/assets/8262d3c1-504a-48dd-9fda-6519d87add71" />
+
 
 
 ### Page de connexion
-<img width="2732" height="1700" alt="login" src="https://github.com/user-attachments/assets/9ffd8c5a-668b-453c-809a-871a02d278b6" />
+<img width="2732" height="1700" alt="login" src="https://github.com/user-attachments/assets/5fd0c2a6-8110-497d-90cb-c117804e00d3" />
+
 
 
 ### Tableau de bord Administrateur
-<img width="2732" height="1700" alt="dashboard" src="https://github.com/user-attachments/assets/56aa3674-a6ff-4c1f-a042-6b56f1fd8493" />
+<img width="2732" height="1700" alt="dashboard" src="https://github.com/user-attachments/assets/b1d973b1-d84e-4989-a281-1c3c822f97be" />
+
 
 
 ### Guichet (Dépôts et Retraits)
-<img width="2732" height="1700" alt="guichet" src="https://github.com/user-attachments/assets/a651ea6b-00b3-4899-ae2f-b5faddc4415c" />
+<img width="2732" height="1700" alt="guichet" src="https://github.com/user-attachments/assets/ee9f283f-0f42-4865-b319-0ea882fdff6c" />
+
 
 
 ### Gestion des prêts internes
-<img width="2732" height="1700" alt="prets" src="https://github.com/user-attachments/assets/e1e119cb-b2e2-4723-ab91-d16a1a815dea" />
+<img width="2732" height="1700" alt="prets" src="https://github.com/user-attachments/assets/7decc792-ca75-4ad3-b431-48df2ef302de" />
+
 
 
 ### Gestion des demandes d'adhésion
-<img width="2732" height="1700" alt="adhesions" src="https://github.com/user-attachments/assets/821f3e93-4601-4607-bf51-57967b4ff60c" />
+<img width="2732" height="1700" alt="adhesions" src="https://github.com/user-attachments/assets/0a5385df-cc78-489d-baad-e6ba3f8b883e" />
 
 
 ---
